@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "threebot-connector-v1",
+  "id": "healthvietnam",
+  "name": "Health Vietnam",
+  "description": "Query evidence-linked medical guides, 16 core WHO Asia-Pacific & clinical health calculators, medical hubs, and Vietnamese healthcare jobs via Health Vietnam's public read-only MCP server.",
+  "category": "Knowledge",
+  "trustTier": "official-http-oauth",
+  "transport": "http",
+  "requiresReview": false,
+  "vendor": "Health Vietnam",
+  "homepage": "https://healthvietnam.com",
+  "docsUrl": "https://github.com/healthvietnam/healthvietnam.com",
+  "icon": "v1/icons/healthvietnam.svg",
+  "iconUrl": "https://raw.githubusercontent.com/swk-tools/threebot-catalog/main/v1/icons/healthvietnam.svg",
+  "tags": [
+    "health",
+    "medical",
+    "nutrition",
+    "calculators",
+    "vietnam"
+  ],
+  "url": "https://healthvietnam.com/mcp",
+  "auth": {
+    "type": "none",
+    "note": "Public zero-auth read-only MCP endpoint; 9 Streamable HTTP tools available without signup or API keys."
+  }
+}
